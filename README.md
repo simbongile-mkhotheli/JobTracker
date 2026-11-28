@@ -1,5 +1,7 @@
 # JobTracker
 
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/simbongile-mkhotheli/badge.svg)](https://hub.xerj.org/contributors/simbongile-mkhotheli)
+
 JobTracker is a responsive dashboard for tracking job applications, built with **React, TypeScript, Vite, Tailwind CSS, and Supabase**.
 
 [**Live Application**](https://job-tracker-seven-self.vercel.app/) · [**Source Code**](https://github.com/simbongile-mkhotheli/JobTracker) · [**Getting Started**](#getting-started)
